@@ -5,7 +5,7 @@ go 1.21
 toolchain go1.27.5
 
 require (
-	github.com/docker/docker-credential-helpers v0.9.13
+	github.com/docker/docker-credential-helpers v0.9.14
 	github.com/stretchr/testify v1.12.1
 )
 
